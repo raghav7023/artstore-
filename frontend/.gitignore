@@ -22,8 +22,8 @@ backend/.env.*
 .env.development.local
 .env.production.local
 frontend/.env.local
-frontend/.env.development.local
-frontend/.env.production.local
+frontend/.env.development
+frontend/.env.production
 
 # Editor directories and files
 .vscode/*
